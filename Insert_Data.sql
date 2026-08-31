@@ -71,4 +71,3 @@ VALUES
 (4,350,'Visa','2026-09-02'),
 (5,500,'Cash','2026-09-03'),
 (6,300,'Cash','2026-09-04');
-select * from Appointment
